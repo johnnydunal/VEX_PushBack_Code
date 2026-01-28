@@ -51,9 +51,11 @@ void scoreUpper() // Starts scoring on upper goal
     {
         scoreMotor.brake();
         scoreRunning = false;
+        scorePiston.set_value(false);
     }
     else 
     {
+        scorePiston.set_value(true);
         scoreMotor.move(127);
         scoreRunning = true;
     }

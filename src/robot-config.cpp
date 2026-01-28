@@ -13,9 +13,12 @@ pros::MotorGroup leftMotors({-11, -12, -13}, pros::MotorGearset::green);
 pros::MotorGroup rightMotors({18, 19, 20}, pros::MotorGearset::green);
 
 // motors
-pros::Motor intakeMotor1(-1, pros::v5::MotorGears::green);
+pros::Motor intakeMotor1(1, pros::v5::MotorGears::green);
 pros::Motor intakeMotor2(-2, pros::v5::MotorGears::green);
 pros::Motor scoreMotor(-7, pros::MotorGearset::green);
+
+// pneumatics
+pros::adi::DigitalOut scorePiston(1);
 
 // Inertial Sensor on port 3
 pros::Imu imu(3);
