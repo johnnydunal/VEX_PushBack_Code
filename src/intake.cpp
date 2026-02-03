@@ -13,8 +13,9 @@ void stopAllIntake() // turns intake and scoring off
     intakeMotor1.brake();
     intakeMotor2.brake();
     scoreMotor.brake();
-    intakeRunning = false;
+    scorePiston.set_value(false);
     scoreRunning = false;
+    intakeRunning = false;
 }
 
 void intakeIn() // turns intake on
@@ -28,6 +29,9 @@ void intakeIn() // turns intake on
         intakeMotor1.move(intakeMaxSpeed);
         intakeMotor2.move(intakeMaxSpeed);
         intakeRunning = true;
+        if(!scoreRunning){ // make score motor move back slowly while intake is running
+            scoreMotor.move(-100);
+        }
     }
 }
 
