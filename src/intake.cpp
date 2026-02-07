@@ -30,7 +30,7 @@ void intakeIn() // turns intake on
         intakeMotor2.move(intakeMaxSpeed);
         intakeRunning = true;
         if(!scoreRunning){ // make score motor move back slowly while intake is running
-            scoreMotor.move(-100);
+            scoreMotor.move(-127);
         }
     }
 }

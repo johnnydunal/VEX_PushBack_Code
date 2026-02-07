@@ -11,6 +11,8 @@ void rightSoloWinPointAuton();
 
 void leftSoloWinPointAuton();
 
-extern void (*autons[5])(); // Array of auton function pointers
+void noAuton();
+
+extern void (*autons[6])(); // Array of auton function pointers
 
 #endif

@@ -83,8 +83,7 @@ void opcontrol() {
     
     // loop to continuously update motors
     while (true) {
-
-        // toggle intake and scoring
+        
         if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_R2)) { // Intake IN
             intakeIn();
         }
@@ -97,8 +96,7 @@ void opcontrol() {
         else if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_L1)) { // Scoring MIDDLE GOAL
             scoreMiddle();
         }
-        else if(controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_A))
-        {
+        else if(controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_A)) {
             stopAllIntake();
         }
 

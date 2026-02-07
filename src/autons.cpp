@@ -23,10 +23,9 @@ void skillsAuton() // Auton 0
 {
     // Skills auton code goes here
 
-    // Remember: Skills matches use different field configuration
+    chassis.moveToPoint(0, 12, 5000);
+    chassis.moveToPoint(0, -20, 20000, {.forwards = false});
 
-    pros::delay(5000);
-    controller.rumble(".");
 }
 
 void rightLongGoalAuton() // Auton 1
@@ -61,5 +60,13 @@ void leftSoloWinPointAuton() // Auton 4
     controller.rumble(".-.-.");
 }
 
+void noAuton() // Auton 4
+{
+    // Left solo win point auton code goes here
+
+    pros::delay(5000);
+    controller.rumble(".-.-.");
+}
+
 // Array of pointers to the auton functions
-void (*autons[5])() = { skillsAuton, rightLongGoalAuton, leftLongGoalAuton, rightSoloWinPointAuton, leftSoloWinPointAuton};
+void (*autons[6])() = { skillsAuton, rightLongGoalAuton, leftLongGoalAuton, rightSoloWinPointAuton, leftSoloWinPointAuton, noAuton};

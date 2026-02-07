@@ -5,7 +5,7 @@
 
 extern const int AUTON_COUNT;
 extern int selectedAuton;
-extern std::string autonNames[5];
+extern std::string autonNames[6];
 
 void selectAuton();
 void showSpecs();

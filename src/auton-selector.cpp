@@ -1,14 +1,15 @@
 #include "main.h"
 #include <string>
 
-const int AUTON_COUNT = 5;
-int selectedAuton = 0;
+const int AUTON_COUNT = 6;
+int selectedAuton = 0; // Ensure this is set to the right auton before downloading code!
 
-std::string autonNames[AUTON_COUNT] = {"Skills", "Right - Long Goal", "Left - Long Goal", "Right - Solo Win Point", "Left - Solo Win Point"};
+std::string autonNames[AUTON_COUNT] = {"Skills", "Right - Long Goal", "Left - Long Goal", "Right - Solo Win Point", "Left - Solo Win Point", "No Auton"};
 
 void selectAuton()
 {
 
+    /*
     while(true){
 
         if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_RIGHT)) {
@@ -25,6 +26,7 @@ void selectAuton()
     }
 
     controller.clear();
+    */
 }
 
 void showSpecs()

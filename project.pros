@@ -1,7 +1,7 @@
 {
   "py/object": "pros.conductor.project.Project",
   "py/state": {
-    "project_name": "PushBack_Code",
+    "project_name": "Skills_Auton",
     "target": "v5",
     "templates": {
       "LemLib": {
@@ -636,7 +636,7 @@
     },
     "upload_options": {
       "icon": "pros",
-      "slot": 1,
+      "slot": 2,
       "description": "Code for VEX Push Back"
     },
     "use_early_access": false
