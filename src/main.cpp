@@ -1,5 +1,6 @@
 #include "main.h"
 #include "lemlib/api.hpp" // IWYU pragma: keep
+#include "pros/misc.h"
 #include "pros/motors.h"
 
 
@@ -98,6 +99,9 @@ void opcontrol() {
         }
         else if(controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_A)) {
             stopAllIntake();
+        }
+        else if(controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_X)) {
+            matchLoad();
         }
 
         // get joystick positions

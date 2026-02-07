@@ -3,6 +3,7 @@
 // booleans that keep track of intake state
 bool intakeRunning = false;
 bool scoreRunning = false;
+bool matchLoadRunning = false;
 
 int intakeMaxSpeed = 127;
 
@@ -16,6 +17,20 @@ void stopAllIntake() // turns intake and scoring off
     scorePiston.set_value(false);
     scoreRunning = false;
     intakeRunning = false;
+}
+
+void matchLoad() // Toggle the match loader
+{
+    if(matchLoadRunning)
+    {
+        matchLoaderPiston.set_value(false);
+        matchLoadRunning = false;
+    }
+    else 
+    {
+        matchLoaderPiston.set_value(true);
+        matchLoadRunning = true;
+    }
 }
 
 void intakeIn() // turns intake on

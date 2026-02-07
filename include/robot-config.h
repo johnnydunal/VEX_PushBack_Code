@@ -15,6 +15,7 @@ extern pros::Motor intakeMotor2;
 extern pros::Motor scoreMotor;
 
 extern pros::adi::DigitalOut scorePiston;
+extern pros::adi::DigitalOut matchLoaderPiston;
 
 // Inertial Sensor on port 2
 extern pros::Imu imu;

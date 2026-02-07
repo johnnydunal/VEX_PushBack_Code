@@ -19,6 +19,7 @@ pros::Motor scoreMotor(-7, pros::MotorGearset::green);
 
 // pneumatics
 pros::adi::DigitalOut scorePiston(1);
+pros::adi::DigitalOut matchLoaderPiston(2);
 
 // Inertial Sensor on port 3
 pros::Imu imu(3);

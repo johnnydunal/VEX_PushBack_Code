@@ -7,6 +7,7 @@
 // Booleans to keep track of intake state
 extern bool intakeRunning;
 extern bool scoreRunning;
+extern bool matchLoadRunning;
 
 void stopAllIntake();
 
@@ -19,5 +20,7 @@ void scoreUpper();
 void scoreMiddle();
 
 void updateIntakeSpeed();
+
+void matchLoad();
 
 #endif
