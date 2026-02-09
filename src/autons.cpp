@@ -23,8 +23,8 @@ void skillsAuton() // Auton 0
 {
     // Skills auton code goes here
 
-    chassis.moveToPoint(0, 12, 5000);
-    chassis.moveToPoint(0, -20, 20000, {.forwards = false});
+    chassis.moveToPoint(0, -16, 5000, {.forwards = false});
+    chassis.moveToPoint(0, 32, 9000);
 
 }
 
@@ -62,10 +62,9 @@ void leftSoloWinPointAuton() // Auton 4
 
 void noAuton() // Auton 4
 {
-    // Left solo win point auton code goes here
-
-    pros::delay(5000);
-    controller.rumble(".-.-.");
+    
+    chassis.moveToPoint(0, 24, 5000);
+    
 }
 
 // Array of pointers to the auton functions

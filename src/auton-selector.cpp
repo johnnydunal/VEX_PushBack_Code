@@ -2,7 +2,7 @@
 #include <string>
 
 const int AUTON_COUNT = 6;
-int selectedAuton = 0; // Ensure this is set to the right auton before downloading code!
+int selectedAuton = 5; // Ensure this is set to the right auton before downloading code!
 
 std::string autonNames[AUTON_COUNT] = {"Skills", "Right - Long Goal", "Left - Long Goal", "Right - Solo Win Point", "Left - Solo Win Point", "No Auton"};
 
